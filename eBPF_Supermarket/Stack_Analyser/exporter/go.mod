@@ -1,6 +1,6 @@
 module github.com/linuxkerneltravel/lmp/eBPF_Supermarket/Stack_Analyzer/exporter
 
-go 1.24.0
+go 1.25
 
 require (
 	github.com/bufbuild/connect-go v1.10.0
@@ -21,7 +21,7 @@ require (
 	github.com/grafana/regexp v0.0.0-20221122212121-6b5c0a4cb7fd // indirect
 	github.com/hashicorp/golang-lru/v2 v2.0.5 // indirect
 	github.com/jpillora/backoff v1.0.0 // indirect
-	github.com/klauspost/compress v1.17.3 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/kr/text v0.2.0 // indirect
 	github.com/mwitkow/go-conntrack v0.0.0-20190716064945-2f068394615f // indirect
 	github.com/prometheus/client_golang v1.18.0 // indirect
