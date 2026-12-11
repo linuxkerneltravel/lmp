@@ -168,7 +168,7 @@
     "@typescript-eslint/parser": "^5.53.0",
     "@vscode/test-electron": "^2.2.3",
     "eslint": "^8.34.0",
-    "glob": "^8.1.0",
+    "glob": "^14.0.6",
     "mocha": "^10.2.0",
     "prettier": "3.0.2",
     "ts-loader": "^9.4.2",
