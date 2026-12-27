@@ -36,7 +36,7 @@ require (
 	github.com/swaggo/gin-swagger v1.3.0
 	github.com/swaggo/swag v1.8.4
 	github.com/tklauser/go-sysconf v0.3.9 // indirect
-	github.com/unrolled/secure v1.0.7
+	github.com/unrolled/secure v1.18.0
 	github.com/urfave/cli v1.20.0
 	go.uber.org/zap v1.16.0
 	golang.org/x/sync v0.1.0
